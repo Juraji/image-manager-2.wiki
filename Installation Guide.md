@@ -14,6 +14,9 @@ Todo
 ## Linux
 For now I only have the install guide for Ubuntu/apt based linux. _Since I don't have any real experience with other linux distributions._
 
+> Oracle screwed a lot of developers (and users) over by requiring a licence/login for it's Java 8+ implementations.
+> I have edited the how-to for OpenJDK, it's the same, just maintained and supported by a community.
+
 ### Ubuntu
 
 __Installing Java:__
