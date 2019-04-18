@@ -16,23 +16,16 @@ For now I only have the install guide for Ubuntu/apt based linux. _Since I don't
 
 > Oracle screwed a lot of developers (and users) over by requiring a licence/login for it's Java 8+ implementations.
 > I have edited the how-to for OpenJDK, it's the same, just maintained and supported by a community.
+> Also easier install! For those who know: The required OpenJFX components are packaged for Windows, Linux and mac! 
 
 ### Ubuntu
 
 __Installing Java:__
-> This is a shortened version of [Digital Ocean's guide](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04#installing-the-oracle-jdk).  
-> As Oracle's Java 8 is not available in the default application repository for Linux Ubuntu, we'll add a new repository.
-> This repository contains only the Java 8 installer, but it will make receiving updates and running Image Manager 2 a lot easier! 
-
 1. Open the terminal with `ctrl+alt+T` or search for `Terminal` in the app drawer.
-2. Add the WebUpd8 Java repository with this command: `sudo add-apt-repository ppa:webupd8team/java` and press `Enter`.
-3. The terminal will output some information about the application repository it is going to add to your system.  
-Press `Enter` to continue.
-4. Install Java 8 by entering `sudo apt install oracle-java8-installer` and press `Enter`.
-5. Accept the agreements as they pop up within the terminal. This is down by selecting the `<OK>` button and pressing `Enter`.
-6. Wait while the application is installing. This will only take a minute, depending in the speed of your internet connection and PC.
+2. Issue the command `$ sudo apt install openjdk-11-jre`.
+3. Accept the installation and wait for a blip for the installation to finish
 
-Great, Java 8 is now installed and ready to go.
+Great, Java 11 is now installed and ready to go.
 
 __Running Image Manager:__
 
